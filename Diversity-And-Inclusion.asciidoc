@@ -1,4 +1,5 @@
 ## Diversity And Inclusion
+
 * Not only about Women and Men
 * Fairness / equality
 * Part of Foundation of the JUG
@@ -14,6 +15,6 @@
 ** Set objectives for what you want to achieve
 * Be friendly/welcoming
 * Address toxic environments
-** be empathetic
+** Be empathetic
 * Highlight achievements of the underrepresented community
 * Be intentional - make it a priority
