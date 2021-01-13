@@ -5,7 +5,7 @@ https://github.com/devnexus/jug-site/wiki[**Home**]
 * link:Attendance-Sustainability[**Attendance Sustainability**]
 * link:Diversity-And-Inclusion[**Diversity And Inclusion**]
 * link:JUG-Communication-and-Collaboration-Channels[**JUG Communication and Collaboration Channels**]
-* link:Kids Engagement-Via-JUGs[**Kids Engagement Via JUGs**]
+* link:Kids-Engagement-Via-JUGs[**Kids Engagement Via JUGs**]
 
 # Notes
 * link:Notes-From-2021-JUG-Leader-Summit[**Notes From 2021 JUG Leader Summit**]
