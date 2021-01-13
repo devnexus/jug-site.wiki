@@ -1,22 +1,23 @@
-# Pages
-
 https://github.com/devnexus/jug-site/wiki[**Home**]
 
 
-## Hitchhikers Guide To Running a JUG
-### Notes
-* link:Notes-From-2021-JUG-Leader-Summit[**Notes From 2021 JUG Leader Summit**]
+# Hitchhikers Guide To Running a JUG
+* link:Attendance-Sustainability[**Attendance Sustainability**]
+* link:Diversity-And-Inclusion[**Diversity And Inclusion**]
+* link:JUG-Communication-and-Collaboration-Channels[**JUG Communication and Collaboration Channels**]
+* link:Kids Engagement-Via-JUGs[**Kids Engagement Via JUGs**]
 
+# Notes
+* link:Notes-From-2021-JUG-Leader-Summit[**Notes From 2021 JUG Leader Summit**]
 * link:Notes-From-2020-JUG-Leader-Summit[**Notes From 2020 JUG Leader Summit**]
 
 
-### Polling
-link:Topic-Polling-from-2021-JUG-Leader-Summit[**Topic Polling from 2021 JUG Leader Summit**]
+## Polling
+* link:Topic-Polling-from-2021-JUG-Leader-Summit[**Topic Polling from 2021 JUG Leader Summit**]
+* link:Topic-Polling-from-2020-JUG-Leader-Summit[**Topic Polling from 2020 JUG Leader Summit**]
 
-link:Topic-Polling-from-2020-JUG-Leader-Summit[**Topic Polling from 2020 JUG Leader Summit**]
+# Help
 
-## Help
-
-## Code Of Conduct
+# Code Of Conduct
 
 https://devnexus.com/code-of-conduct[**Code Of Conduct**]
