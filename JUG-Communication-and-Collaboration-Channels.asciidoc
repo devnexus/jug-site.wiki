@@ -10,6 +10,6 @@
 * Why?
 ** Contacts by Geo Location
 ** Push/Pull of Content
-** Iprove discover of comm channels
+** Improve discovery of comm channels
 ** JUG FAQ
 ** JUG Leaders Newsletter?
