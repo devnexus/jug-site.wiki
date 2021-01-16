@@ -21,8 +21,6 @@
 * link:Topic-Polling-from-2021-JUG-Leader-Summit[**Topic Polling from 2021 JUG Leader Summit**]
 * link:Topic-Polling-from-2020-JUG-Leader-Summit[**Topic Polling from 2020 JUG Leader Summit**]
 
-# Help
-
 # Code Of Conduct
 
 https://devnexus.com/code-of-conduct[**Code Of Conduct**]
