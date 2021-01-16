@@ -3,7 +3,12 @@
 * link:Attendance-Sustainability[**Attendance Sustainability**]
 ** link:Attendance-Sustainability#Logistics[**Logistics**]
 ** link:Attendance-Sustainability#Topics[**Topics**]
+** link:Attendance-Sustainability#Finance[**Finance**]
+** link:Attendance-Sustainability#Outreach[**Outreach**]
+** link:Attendance-Sustainability#Leadership[**Leadership**]
 * link:Diversity-And-Inclusion[**Diversity And Inclusion**]
+** link:Diversity-And-Inclusion#Goals[**Goals**]
+** link:Diversity-And-Inclusion#Outreach[**Outreach**]
 * link:JUG-Communication-and-Collaboration-Channels[**JUG Communication and Collaboration Channels**]
 * link:Kids-Engagement-Via-JUGs[**Kids Engagement Via JUGs**]
 
