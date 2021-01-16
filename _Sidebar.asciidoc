@@ -1,4 +1,4 @@
-# Home
+# JUG Leader Site
 
 https://github.com/devnexus/jug-site/wiki[**Home**]
 
