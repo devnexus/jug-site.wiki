@@ -1,3 +1,6 @@
+# Home
+https://github.com/devnexus/jug-site/wiki[**Home**]
+
 # Hitchhikers Guide To Running a JUG
 
 * link:Attendance-Sustainability[**Attendance Sustainability**]
@@ -24,6 +27,3 @@
 # Code Of Conduct
 
 https://devnexus.com/code-of-conduct[**Code Of Conduct**]
-
-# Home
-https://github.com/devnexus/jug-site/wiki[**Home**]
